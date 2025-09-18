@@ -1,0 +1,70 @@
+/* Diff checker panel */
+
+div.diffchecker_panel{
+    margin-top: 4em;
+}
+
+div.diffchecker_panel table.diffchecker_table {
+    max-width: 100%;
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+
+div.diffchecker_panel div.diffchecker_title{
+   margin-bottom: 3em;
+}
+
+div.diffchecker_panel div.diffchecker_headings{
+    margin-bottom: 2em;
+}
+
+div.diffchecker_panel table.diffchecker_table td {
+    vertical-align: top;
+    word-wrap: anywhere;
+    overflow:hidden;
+    font-family: "Courier New";
+}
+
+div.diffchecker_panel table.diffchecker_table td span{
+    white-space: pre-wrap;
+}
+
+
+div.diffchecker_panel table.diffchecker_table tr.diffchecker_row td.diff_left_row_number {
+    min-width: 4%;
+    width: 4%;
+    padding-right: 4px;
+}
+
+div.diffchecker_panel table.diffchecker_table tr.diffchecker_row td.diff_left_line {
+    min-width: 45%;
+    max-width: 45%;
+    width: 45%;
+}
+
+div.diffchecker_panel table.diffchecker_table tr.diffchecker_row td.diff_right_row_number {
+    min-width: 4%;
+    width: 4%;
+    padding-right: 4px;
+}
+
+div.diffchecker_panel table.diffchecker_table tr.diffchecker_row td.diff_right_line {
+    min-width: 45%;
+    max-width: 45%;
+    width: 45%;
+}
+
+div.diffchecker_panel span.diffchecker_removals {
+    padding: 0.1em 0.3em;
+}
+
+div.diffchecker_panel span.diffchecker_additions {
+    padding: 0.1em 0.3em;
+}
+
+
+
+
+

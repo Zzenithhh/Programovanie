@@ -1,0 +1,242 @@
+p.prog2_eval_gcc_err_list {
+}
+
+div.sub_report_header {
+    border-top-color: #7a7a7a;
+}
+
+div.sub_report_header div.sub_report_title {
+    border-bottom-color: #3b4351;
+}
+
+div.prog2submission_detail div.panel:not(.prog2eval_test_scenario,.prog2eval_test_case) div.panel-header {
+    /*margin-bottom: 2em;*/
+    background: #5755d9 !important;
+    color: white !important;
+}
+
+div.prog2submission_detail div.sub_view_build_status span.label-primary.badge:not([data-badge])::after,
+div.prog2submission_detail div.sub_view_build_status span.label-primary.badge[data-badge]::after {
+    box-shadow: 0 0 0 0.08rem white !important;
+    -webkit-box-shadow: 0 0 0 0.08rem white !important;
+    -moz-box-shadow: 0 0 0 0.08rem white !important;
+    background: #5755d9 !important;
+    color: white !important;
+    transform: translate(-.05rem, -.7rem);
+}
+
+div.prog2submission_detail div.sub_view_build_status span.label-error.badge:not([data-badge])::after,
+div.prog2submission_detail div.sub_view_build_status span.label-error.badge[data-badge]::after {
+    box-shadow: 0 0 0 0.08rem white !important;
+    -webkit-box-shadow: 0 0 0 0.08rem white !important;
+    -moz-box-shadow: 0 0 0 0.08rem white !important;
+    background: #e85600 !important;
+    color: white !important;
+    transform: translate(-.05rem, -.7rem);
+}
+
+div.prog2submission_detail table.sub_view_points tr:not(:last-child) td {
+    border-bottom: 1px solid #dadee4;
+}
+
+
+div.prog2submission_detail div.panel.panel_scenario_points table.table_scenario_points tr.text-error td {
+    background: #fff3f0 !important;
+}
+
+div.prog2submission_detail div.panel.panel_scenario_points table.table_scenario_points tr.text-error td:nth-child(2) {
+    color: #ff4800 !important;
+}
+
+div.prog2submission_detail div.panel.panel_scenario_points table.table_scenario_points td a.text-error {
+    color: #ff4800 !important;
+}
+
+div.prog2submission_detail div.panel.panel_scenario_points table.table_scenario_points tr:last-child td {
+    border-top: 1px solid #dadee4;
+}
+
+div.prog2submission_detail div.panel.panel_scenario_points table.table_scenario_points tr th {
+    border-bottom-color: #dbd9d9;
+}
+
+div.prog2submission_detail div.panel.panel_scenario_list ol li a {
+    color: #5755d9 !important;
+    background: #f3f3ff;
+    padding: 0.1em 0.3em;
+    border: 1px solid #adacf4;
+}
+
+div.prog2submission_detail div.panel.panel_scenario_list ol.ol_scenario_list li:not(li:last-child) {
+    border-bottom-color: #dbdbdd;
+}
+
+div.prog2submission_detail div.columns_intro div.column div.panel div.panel-header {
+    background: #f2f2f2 !important;
+    color: #3b4351 !important;
+    font-weight: bold !important;
+}
+
+
+div.panel.prog2_eval_report_notices {
+}
+
+div.prog2submission_detail div.columns_intro div.panel, div.prog2submission_detail div.columns_scenario div.panel {
+    border: 1px solid #999;
+}
+
+div.panel.prog2_eval_report_notices div.panel-header {
+    background-color: #f7f7f7;
+}
+
+div.panel.prog2_eval_report_notices div.panel-body {
+}
+
+div.panel.prog2_eval_report_notices div.panel-body > div {
+}
+
+
+div.prog2eval_test_scenario {
+
+}
+
+div.prog2eval_test_scenario > .panel-body {
+}
+
+
+div.prog2eval_test_scenario > .panel-header {
+    /*background: #f7f7f7 !important;*/
+}
+
+div.prog2eval_test_scenario > .panel-header.pass {
+    border-bottom-color: #32b643;
+}
+
+div.prog2eval_test_scenario > .panel-header.fail {
+    border-bottom-color: #e85600;
+}
+
+div.prog2eval_test_scenario > .panel-header .scenario_points {
+
+}
+
+div.prog2eval_test_scenario > .panel-header .scenario_points.pass {
+    background-color: #f7f7f7;
+    border: 1px solid #c9c9c9;
+}
+
+div.prog2eval_test_scenario > .panel-header .scenario_points.fail {
+    color: #bc3e00;
+    border: 1px solid #ffaa79;
+    background-color: #ffe9dc;
+}
+
+div.prog2eval_test_scenario > .panel-header .scenario_heading {
+
+}
+
+
+div.prog2eval_test_case {
+
+}
+
+div.prog2eval_test_case .panel-header {
+    background-color: #f7f7f7;
+}
+
+div.prog2eval_test_case .panel-footer {
+    background-color: #f6f6f6;
+}
+
+div.prog2eval_test_case table {
+
+}
+
+div.prog2eval_test_case table td.io_border {
+    border-left-color: #ddd;
+}
+
+div.prog2eval_test_case table td.io_border p {
+
+}
+
+
+div.prog2eval_test_case table td {
+
+}
+
+tr.prog2eval_test_case_output td {
+    border-bottom-color: #ddd;
+    border-top-color: #ddd;
+}
+
+
+div.prog2eval_test_case table td {
+}
+
+div.prog2eval_test_case pre {
+
+}
+
+div.prog2eval_test_case pre.program_output_pass {
+    border-left-color: #32b643;
+}
+
+div.prog2eval_test_case pre.program_output_fail {
+    border-left-color: #e85600;
+}
+
+div.prog2_scenarios_table .panel-header,
+div.prog2_scenarios_list .panel-header {
+    background: #5755d9 !important;
+}
+
+div.sub_view_notices .panel-header,
+div.sub_view_build_status_and_points .panel-header {
+    background: #f3f3f3 !important;
+    color: #3b4351 !important;
+    font-weight: bold;
+}
+
+.prog2eval_report > p.text-center:first-child span {
+    color: #e85600;
+    background: #fff0e7;
+    padding: 1em;
+    border: 1px solid #e85600;
+}
+
+.prog2eval_report > p.text-center:first-child {
+    margin: 3em 0;
+}
+
+table.prog2eval_report_scenario_points_table tr:not(.text-error) td:nth-child(2) {
+    color: #099d00;
+    font-weight: bold;
+}
+
+div.prog2eval_test_case div.columns table tr:not(:last-child) td {
+    border-bottom: 1px solid #ececec;
+}
+
+div.prog2eval_test_case table tr:not(:last-child) td {
+    border-bottom: 1px solid #ececec;
+}
+
+div.prog2eval_test_case {
+    border: .05rem solid #9a9a9a !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

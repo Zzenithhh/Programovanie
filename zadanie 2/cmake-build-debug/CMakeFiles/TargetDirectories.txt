@@ -1,0 +1,3 @@
+/Users/arikmirnij/Документи/STU FEI Bc/Semester 2/Programovanie/zadanie 2/cmake-build-debug/CMakeFiles/z2.dir
+/Users/arikmirnij/Документи/STU FEI Bc/Semester 2/Programovanie/zadanie 2/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/arikmirnij/Документи/STU FEI Bc/Semester 2/Programovanie/zadanie 2/cmake-build-debug/CMakeFiles/rebuild_cache.dir

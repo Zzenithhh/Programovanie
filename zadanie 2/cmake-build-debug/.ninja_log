@@ -1,0 +1,5 @@
+# ninja log v6
+2	191	1745411391700255775	CMakeFiles/z2.dir/src/data.c.o	616a684eeb84cac
+0	200	1745411391699159289	CMakeFiles/z2.dir/src/functions.c.o	114ed904f46a659a
+2	202	1745411391700405642	CMakeFiles/z2.dir/src/z2.c.o	da8ce24a5bc32c
+202	323	1745411391900866160	z2	fd867bf6e465bfae

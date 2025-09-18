@@ -1,0 +1,805 @@
+div.prog2container { /* container */
+    /*padding-top: 2.0em;*/
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+div#prog2_header_container {
+    /*margin-bottom: 3em;*/
+    padding: 3em 0 3em 0;
+}
+
+
+div.divider {
+    margin: 1.0rem 0 !important;
+}
+
+div.prog2menu form.prog2_header_search_form input[type="text"]::placeholder {
+    opacity: 50%;
+}
+
+span.token.tab {
+    border: none !important;
+    display: inherit !important;
+}
+
+div.sub_notification {
+    position: -webkit-sticky;
+    position: sticky;
+    z-index: 9999;
+    top: 0;
+    display: none;
+}
+
+div.sub_notification.sub_notification_active {
+    position: -webkit-sticky;
+    position: sticky;
+    z-index: 9999;
+    top: 0;
+    display: block;
+    /*margin: 0 0 1.2em 0;*/
+}
+
+code.language-none,
+code.language-bash,
+code.language-clike,
+code.language-css,
+code.language-js,
+code.language-treeview,
+code.language-txt,
+code.language-ini {
+    padding-left: 0;
+
+}
+
+a.prog2_download_link {
+    padding: 1em 0.8em;
+    margin-left: 0.2em;
+    margin-right: 0.2em;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    border-radius: 5px;
+    white-space: pre;
+    line-height: 4em;
+}
+
+p.my_heading {
+    padding: 1.0em 1.0em;
+    margin-top: 3em !important;
+    border-left-width: 4px;
+    border-left-style: dotted;
+    text-align: left;
+    font-weight: bold;
+}
+
+/* HEADER */
+div.prog2header {
+    /*margin-bottom: 2em;*/
+}
+
+
+div.prog2menu {
+    /*padding: 1em 0em;*/
+}
+
+div.prog2menu_separator {
+    margin: 1.5em 0;
+}
+
+/* BODY */
+
+body {
+    font-family: 'Open Sans', sans-serif !important;
+    /*font-size: 1em !important;*/
+}
+
+div.prog2body {
+    /*background: #e6e3ff;*/
+}
+
+
+div.prog2breadcrumbs {
+    margin: 1em 0 1em 0;
+}
+
+div.prog2content {
+}
+
+/* FOOTER */
+div.prog2footer {
+    margin: 1.5em 0 3em 0;
+    /*padding: 0 1em 0 1em;*/
+}
+
+div.prog2footer > div.divider {
+    margin: 0 0 2em 0;
+}
+
+/* USER HOME*/
+div.prog2user_welcome_word {
+
+}
+
+
+/* PROGRESS BAR */
+div.prog2user_progress_bar {
+    margin: 2em 0 0 0;
+}
+
+div.prog2user_progress_bar div.progress_bar_label {
+    margin: 0 0 1em 0;
+    padding-bottom: 0.8em;
+}
+
+div.prog2user_progress_bar div.progress_bar_min {
+    height: 1.5rem;
+    line-height: 1.5rem;
+}
+
+div.prog2user_progress_bar div.progress_bar_max {
+    height: 1.5rem;
+    line-height: 1.5rem;
+}
+
+div.prog2user_progress_bar div.progress_bar {
+    height: 1.5rem;
+}
+
+div.prog2user_progress_bar div.progress_main_item {
+    line-height: 1.5rem;
+    border: none;
+    border-radius: 0;
+}
+
+div.prog2user_progress_bar .bar div.bar-item {
+
+}
+
+div.prog2user_progress_bar div.progress_main_item:first-child {
+    border-radius: 0;
+}
+
+div.prog2user_progress_bar div.progress_points_outside {
+    position: absolute;
+    z-index: 999;
+    width: 4em;
+    left: 0.5em;
+    padding: 0;
+    text-align: left;
+    line-height: 1.5rem;
+}
+
+div.prog2user_progress_bar span.progress_points_inside {
+}
+
+div.prog2user_progress_bar .show-xs.span.progress_points_inside {
+    font-size: 0.9em;
+}
+
+div.prog2user_progress_bar span.progress_remaining_item {
+    line-height: 1.5rem;
+    border: none;
+    border-radius: 0;
+}
+
+div.prog2user_progress_bar div.progress_bar_bottom_label {
+    height: 1.5rem;
+    line-height: 1.5rem;
+    margin-top: 1em;
+}
+
+div.prog2assig_list {
+
+}
+
+div.prog2assig_list div.tile.bg-secondary {
+    border-radius: 10px;
+}
+
+
+div.prog2assig_list .list_header {
+    margin-top: 2em;
+}
+
+div.prog2assig_tile {
+    margin-bottom: 0.5em;
+    padding: 0.5em;
+}
+
+
+/* ASSIGNMENT */
+
+div.prog2assignment {
+
+}
+
+div.prog2assignment_left_panel {
+
+}
+
+div.prog2assignment_right_panel {
+
+}
+
+
+div.prog2assig_info {
+    margin-bottom: 2em;
+    border-radius: 10px;
+}
+
+div.prog2assig_info div.panel-header {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+div.prog2assig_info div.panel-body {
+    text-align: justify;
+    padding: 1.5em 1.8em 0 1.8em;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+div.prog2assig_info div.panel-body ul,
+div.prog2assig_info div.panel-body ol {
+    text-align: justify;
+    list-style-position: outside;
+    padding-left: 1em;
+    margin-bottom: 1.5em;
+}
+
+div.prog2assig_form {
+    margin-bottom: 1.5em;
+    border-radius: 10px;
+}
+
+div.prog2assig_form div.panel-header {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+div.prog2assig_form .panel-body {
+    padding-top: 1.0em;
+    padding-bottom: 1.5em;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+div.prog2assig_form input#input-example-1 {
+    height: 100% !important;
+}
+
+
+
+
+div.prog2assig_blind_review {
+    border: none !important;
+    margin-bottom: 1.5em;
+    border-radius: 10px;
+}
+
+div.prog2assig_blind_review div.panel-header {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+div.prog2assig_blind_review .panel-body {
+    padding-top: 1.0em;
+    padding-bottom: 1.5em;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+div.prog2assig_blind_review input#input-example-1 {
+    height: 100% !important;
+}
+
+
+
+div.prog2assig_blind_review_result {
+    border: none !important;
+    margin-bottom: 1.5em;
+    border-radius: 10px;
+}
+
+div.prog2assig_blind_review_result div.panel-header {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+div.prog2assig_blind_review_result .panel-body {
+    padding-top: 1.0em;
+    padding-bottom: 1.5em;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+div.prog2assig_blind_review_result input#input-example-1 {
+    height: 100% !important;
+}
+
+
+
+
+
+
+
+
+div.prog2assig_spec {
+    border: none;
+}
+
+/* SUBMISSION HISTORY */
+
+div.prog2submission_history_title {
+    margin-top: 2em;
+}
+
+
+/* Blind review */
+
+div.prog2assig_blind_review, div.prog2assig_blind_review_result {
+    margin-bottom: 1.5em;
+}
+
+div.prog2assig_blind_review div.panel-body, div.prog2assig_blind_review_result div.panel-body {
+    text-align: justify;
+    padding: 1.5em 1.6em 1.5em 1.3em;
+}
+
+div.prog2assig_blind_review div.panel-body div.tile, div.prog2assig_blind_review_result div.panel-body div.tile {
+    margin: 1.0em 1.5em 1.0em 1.5em;
+
+}
+
+
+div.code-toolbar > .toolbar button {
+    margin-right: 1em !important;
+}
+
+/* Copy button Prism.js */
+div.code-toolbar > .toolbar a,
+div.code-toolbar > .toolbar span,
+div.code-toolbar > .toolbar button {
+    -webkit-border-radius: unset !important;
+    -moz-border-radius: unset !important;
+    border-radius: unset !important;
+    padding: 0.5em !important;
+    font-size: 1em !important;
+    cursor: pointer !important;
+}
+
+
+/* ERRORS */
+/* HTTP 404 */
+div.prog2_http404 {
+    margin: 2em 0;
+
+}
+
+/* HTTP 500 */
+div.prog2_http500 {
+    margin: 2em 0;
+}
+
+
+/* PROG2 Admin Navigation */
+
+div.prog2admin_panel {
+    margin: 2em 0;
+}
+
+div.prog2admin_header {
+    padding: 0.5em 1.2em !important;
+    display: inline-flex;
+    align-items: center;
+    border-radius: 5px;
+    margin: 0 0.5em;
+}
+
+div.prog2admin_header span.admin-text {
+    margin-left: 0.5em;
+}
+
+div.prog2admin_header.small-screen {
+    margin: 2em 0 1em 0;
+}
+
+div.prog2admin_nav {
+    border-radius: 5px;
+    padding: 0.5em;
+    margin-right: 0.5em;
+}
+
+div.prog2admin_nav.small-screen {
+    margin: 0 1em;
+}
+
+div.prog2admin_nav a {
+    padding: 0 0.5em;
+}
+
+.input-group .form-input {
+    width: 100% !important;
+}
+
+div#input-example-1 {
+    width: 100% !important;
+}
+
+
+/* Testovacie priklady v zadani */
+
+/* Scenar */
+div.prog2_assig_spec_section.test_scenarios div.scenario_title {
+    margin-bottom: 2em;
+}
+
+div.prog2_assig_spec_section.test_scenarios div.scenario_title div.scenario_number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    padding: 1em 0;
+}
+
+div.prog2_assig_spec_section.test_scenarios div.scenario_title div.scenario_text {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding: 1em 1em 1em 2em;
+    text-align: left;
+}
+
+/* Priklad */
+
+div.prog2_assig_spec_section.test_scenarios div.example_container {
+    padding: 2em;
+    margin-bottom: 2em;
+}
+
+div.prog2_assig_spec_section.test_scenarios div.example_title {
+    height: 2em;
+}
+
+div.prog2_assig_spec_section.test_scenarios div.example_title div.example_text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+div.prog2_assig_spec_section.test_scenarios div.test_examples div.example_container pre {
+    margin-bottom: 0 !important;
+    margin-top: 1em !important;
+}
+
+div.prog2_assig_spec_section.test_scenarios div.test_examples div.example_container p {
+    margin-bottom: 0 !important;
+}
+
+
+/* Cislovanie scenarov*/
+div.prog2_assig_spec_section.test_scenarios {
+    counter-reset: scenarios-counter;
+}
+
+div.prog2_assig_spec_section.test_scenarios div.scenario_title {
+    counter-increment: scenarios-counter;
+}
+
+div.prog2_assig_spec_section.test_scenarios div.scenario_title div.scenario_number::after {
+    content: "Scenár " counter(scenarios-counter);
+}
+
+
+/* Cislovanie prikladov */
+
+div.prog2_assig_spec_section.test_scenarios div.test_examples {
+    counter-reset: examples-counter;
+}
+
+div.prog2_assig_spec_section.test_scenarios div.test_examples div.example_container {
+    counter-increment: examples-counter;
+}
+
+div.prog2_assig_spec_section.test_scenarios div.test_examples div.example_container div.example_text::after {
+    content: "Príklad " counter(examples-counter);
+}
+
+
+/* Submission history new 1. 3. 2025 */
+/* Thanks to: https://codepen.io/j471n/pen/vYJaLvm */
+
+/* Timeline Container */
+.prog2assig_submission_history_new {
+    margin: 20px auto;
+    padding: 20px;
+    position: relative;
+}
+
+/* Card container */
+.history_card {
+    position: relative;
+    max-width: 100%;
+}
+
+/* setting padding based on even or odd */
+.history_card:nth-child(odd) {
+    padding: 30px 0 30px 30px;
+}
+
+.history_card:nth-child(even) {
+    padding: 30px 30px 30px 0;
+}
+
+/* Global ::before */
+.history_card::before {
+    content: "";
+    position: absolute;
+    width: 50%;
+    border: dashed var(--timeline-line-color);
+
+}
+
+/* Setting the border of top, bottom, left */
+.history_card:nth-child(odd)::before {
+    left: 0px;
+    top: -4.5px;
+    bottom: -4.5px;
+    border-width: 5px 0 5px 5px;
+    border-radius: 50px 0 0 50px;
+    -webkit-border-radius: 50px 0 0 50px;
+    -moz-border-radius: 50px 0 0 50px;
+}
+
+/* Setting the top and bottom to "-5px" because earlier it was out of a pixel in mobile devices */
+@media only screen and (max-width: 400px) {
+    .history_card:nth-child(odd)::before {
+        top: -5px;
+        bottom: -5px;
+    }
+}
+
+/* Setting the border of top, bottom, right */
+.history_card:nth-child(even)::before {
+    right: 0;
+    top: 0;
+    bottom: 0;
+    border-width: 5px 5px 5px 0;
+    border-radius: 0 50px 50px 0;
+    -webkit-border-radius: 0 50px 50px 0;
+    -moz-border-radius: 0 50px 50px 0;
+}
+
+/* Removing the border if it is the first card */
+.history_card:first-child::before {
+    border-top: 0;
+    border-top-left-radius: 0;
+    -webkit-border-top-left-radius: 0;
+    -moz-border-radius-topleft: 0;
+}
+
+/* Removing the border if it is the last card  and it's odd */
+.history_card:last-child:nth-child(odd)::before {
+    border-bottom: 0;
+    border-bottom-left-radius: 0;
+    -webkit-border-bottom-left-radius: 0;
+    -moz-border-radius-bottomleft: 0;
+}
+
+/* Removing the border if it is the last card  and it's even */
+.history_card:last-child:nth-child(even)::before {
+    border-bottom: 0;
+    border-bottom-right-radius: 0;
+    -webkit-border-bottom-right-radius: 0;
+    -moz-border-radius-bottomright: 0;
+}
+
+/* Information about the timeline */
+.history_card_info {
+    display: flex;
+    flex-direction: column;
+    background: var(--timeline-card-bgcolor);
+    color: var(--timeline-card-text-color);
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    /*padding: 10px;*/
+    box-shadow: 10px 10px 20px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* Title of the card */
+.history_card_info_title {
+    background: var(--timeline-card-title-bgcolor);
+    color: var(--timeline-card-title-color);
+    position: relative;
+    padding: 1.5em;
+    border-radius: 10px 10px 0 0;
+    -webkit-border-radius: 10px 10px 0 0;
+    -moz-border-radius: 10px 10px 0 0;
+}
+
+.history_card_info_content {
+    padding: 0 1.5em 0 1.5em
+}
+
+/* Timeline dot  */
+.history_card:nth-child(odd) .history_card_info_title::before {
+    content: "";
+    position: absolute;
+    left: -35px;
+    width: 15px;
+    height: 15px;
+    background: var(--timeline-dot-color);
+    border-radius: 999px;
+    -webkit-border-radius: 999px;
+    -moz-border-radius: 999px;
+    border: 3px solid var(--timeline-line-color);
+}
+
+.history_card:nth-child(even) .history_card_info_title::before {
+    content: "";
+    position: absolute;
+    right: -35px;
+    width: 15px;
+    height: 15px;
+    background: var(--timeline-dot-color);
+    border-radius: 999px;
+    -webkit-border-radius: 999px;
+    -moz-border-radius: 999px;
+    border: 3px solid var(--timeline-line-color);
+
+}
+
+/* text right if the card is even  */
+.history_card:nth-child(even) > .info > .title {
+    text-align: right;
+}
+
+/* setting dot to the left if the card is odd */
+.history_card:nth-child(odd) > .info > .title::before {
+    left: -45px;
+}
+
+/* setting dot to the right if the card is odd */
+.history_card:nth-child(even) > .info > .title::before {
+    right: -45px;
+}
+
+/*   Login   */
+
+div.prog2login {
+    margin-bottom: 4.5em;
+    height: 3em;
+    line-height: 3em;
+}
+
+div.prog2login div.prog2login_username {
+    padding: 0 1em;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    /*box-shadow: -10px 0 10px rgba(0, 0, 0, 0.2);*/
+}
+
+div.prog2login div.prog2login_username span {
+    padding-left: 0.5em;
+}
+
+div.prog2login div.prog2login_button {
+    padding: 0 1em;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    /*box-shadow: 10px 0 10px rgba(0, 0, 0, 0.2);*/
+}
+
+
+div.prog2login div.username_and_button {
+    display: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    position: relative;
+    top: 25px;
+}
+
+:root {
+    --pulseSize: 0.8em;
+    --blue: rgba(95, 139, 250, .75);
+    --transparentBlue: rgba(95, 139, 250, 0);
+}
+
+div.prog2login .pulse {
+    width: var(--pulseSize);
+    height: var(--pulseSize);
+    border-radius: 50%;
+    background: var(--blue);
+    box-shadow: 0 0 0 var(--blue);
+    animation: pulsing 2s infinite;
+    transition: all 0.2s;
+    cursor: pointer;
+    display: inline-block;
+    margin-right: 0.5em;
+}
+
+div.prog2login .pulse:hover {
+    --blue: rgba(255, 255, 255, 0.75);
+    --transparentBlue: rgba(255, 255, 255, 0);
+}
+
+div.prog2login .pulse:active {
+    transform: scale(1.5);
+}
+
+@keyframes pulsing {
+    from {
+        box-shadow: 0 0 0 0 var(--blue);
+    }
+    70% {
+        box-shadow: 0 0 0 var(--pulseSize) var(--transparentBlue);
+    }
+    to {
+        box-shadow: 0 0 0 0 var(--transparentBlue);
+    }
+}
+
+
+/* Close left panel button */
+
+div.btn_left_panel_close_container {
+    vertical-align: center;
+    cursor: pointer;
+    margin: 0 0 1.5em 1.5em;
+    padding: 0.5em;
+    border-radius: 5px;
+}
+
+/* Progress bar */
+
+/*:root {*/
+/*    --mvalue: var(--bar_width)%;*/
+/*}*/
+
+div.prog2user_progress_bar_points {
+    margin: 3em 0;
+
+    .progress_bar_label {
+        margin-bottom: 1em;
+    }
+}
+
+.progress-bar-points {
+    width: 100%; /* Or whatever width you need */
+    height: 1.8em;
+    line-height: 1.8em;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.progress-bar-points-fill-smooth {
+    height: 100%;
+    border-radius: 8px;
+    animation: progressBarFillSmooth 1.5s ease-out forwards;
+    position: relative;
+    background: linear-gradient(to right, #006400, #228B22);
+}
+
+.progress-bar-points-fill-smooth span {
+    position: absolute;
+    left: 100%; /* Position the text at the right edge of the container */
+    transform: translateX(10px);
+}
+
+
+@keyframes progressBarFillSmooth {
+    0% {
+        width: 0;
+    }
+    100% {
+        width: var(--bar_width);
+        /*background-color: green;*/
+        background: linear-gradient(to right, #006400, #228B22);
+    }
+}
+
+
+
+

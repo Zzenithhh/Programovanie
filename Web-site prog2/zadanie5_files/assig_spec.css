@@ -1,0 +1,310 @@
+div.prog2assignment_spec_html {
+    padding-left: 1.5em;
+    text-align: justify;
+}
+
+div.prog2assignment_spec_html p {
+    margin: 1em 0 2em 0;
+}
+
+div.prog2assignment_spec_html table p {
+    margin: 1em 0 1em 0;
+}
+
+div.prog2assignment_spec_html .panel .panel-body {
+    padding: 0 !important;
+}
+
+div.prog2assignment_spec_html div.panel div.panel-header {
+    margin-bottom: 0 !important;
+}
+
+div.prog2assignment_spec_html div.panel div.panel-footer {
+    margin-top: 0 !important;
+}
+
+div.prog2assignment_spec_html div.panel table tr:first-child td {
+    padding-top: 2em;
+}
+
+div.prog2assignment_spec_html div.panel table tr td:first-child {
+    padding-left: 2em;
+}
+
+div.prog2assignment_spec_html div.panel table tr td:last-child {
+    padding-right: 2em;
+}
+
+div.prog2assignment_spec_html div.panel table tr:last-child td {
+    padding-bottom: 2em;
+}
+
+
+div.prog2assignment_spec_html div.divider {
+    margin: 1.5em 0;
+}
+
+div.prog2assignment_spec_html img {
+    max-width: 100%;
+}
+
+div.prog2assignment_spec_html div.panel table.scoring tr.row-tall td {
+    padding-top: 2em;
+    padding-bottom: 2em;
+    border-left: none;
+    border-right: none;
+    /*border-top: 2px dotted;*/
+    border-bottom: 2px solid;
+
+}
+
+div.prog2assignment_spec_html div.panel table.scoring tr td:first-child {
+    padding-right: 2em;
+    width: 80%;
+}
+
+div.prog2assignment_spec_html div.panel table.scoring tr td:last-child {
+    padding-left: 0;
+    padding-right: 0;
+    text-align: center;
+}
+
+div.prog2assignment_spec_html div.panel table.scoring tr:not(.row-tall) td {
+    padding-bottom: 1em;
+    padding-top: 1em;
+}
+
+div.prog2assignment_spec_html div.panel table.scoring td div.scenario_label {
+    float: left;
+    margin-right: 1em;
+}
+
+div.prog2assignment_spec_html div.panel table.scoring td div.scenario_title {
+    text-align: left;
+}
+
+div.prog2assignment_spec_html div.panel table.scoring td {
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: transparent;
+
+    border-right-width: 1px;
+    border-right-style: solid;
+    border-right-color: transparent;
+}
+
+
+div.prog2assignment_spec_html ol,
+div.prog2assignment_spec_html ul,
+div.prog2assignment_spec_html h1,
+div.prog2assignment_spec_html h2,
+div.prog2assignment_spec_html h3,
+div.prog2assignment_spec_html h4,
+div.prog2assignment_spec_html h5,
+div.prog2assignment_spec_html h6 {
+    text-align: left;
+}
+
+div.prog2assignment_spec_html h4,
+div.prog2assignment_spec_html h5,
+div.prog2assignment_spec_html h6 {
+    margin-top: 1.5em;
+    margin-bottom: 1.0em;
+}
+
+div.prog2assignment_spec_html pre {
+    max-height: 600px;
+    overflow: auto;
+    margin: 2em 0 3em 0;
+}
+
+div.prog2assignment_spec_html ul,
+div.prog2assignment_spec_html ol {
+    margin: 1em 0 3em clamp(1em, 4%, 4%);
+    list-style-position: outside;
+}
+
+div.prog2assignment_spec_html div.prog2_assig_spec_toc ol {
+    list-style-position: inside;
+    padding: 0 1em 2.0em 2em;
+}
+
+div.prog2assignment_spec_html div.prog2_assig_spec_toc ol a {
+    padding: 0.3em;
+    line-height: 2.0em;
+}
+
+div.prog2assignment_spec_html div.prog2_assig_spec_toc ul {
+    list-style-position: inside;
+    border-left-width: 1px;
+    border-left-style: solid;
+    padding-left: 4%;
+    margin: 0.5em 0 1em clamp(1em, 4%, 4%);
+}
+
+div.prog2assignment_spec_html div.columns.image {
+    margin: 3em 0;
+}
+
+div.prog2assignment_spec_html div.columns.image img {
+    max-width: 100%;
+    margin: 0 auto;
+    display: block;
+}
+
+div.prog2assignment_spec_html div.columns.image p.image_label {
+    padding-top: 2em;
+}
+
+div.prog2assignment_spec_html div.panel.scenare div.panel-header {
+    margin-bottom: 1.5em;
+}
+
+div.prog2assignment_spec_html div.panel.scenare div.panel-footer {
+    margin-top: 1.5em;
+}
+
+
+div.prog2assignment_spec_html div.columns.priklady div.column {
+    margin: 1.5em 0 0 0;
+}
+
+div.prog2assignment_spec_html div.prog2_assig_spec_section h3 {
+    margin: 1em 0 1em 0;
+}
+
+div.prog2assignment_spec_html div.prog2_assig_spec_section {
+    margin: 0 0 3em 0;
+}
+
+div.prog2assignment_spec_html div.prog2_assig_spec_subsection {
+    margin: 0 0 3em 0;
+}
+
+div.prog2assignment_spec_html div.prog2_assig_spec_section.zdroje ol {
+    list-style-position: outside;
+}
+
+
+/*  Tabulka s algoritmom battle simulatora */
+
+div.prog2assignment_spec_html table#battle_sim_alg {
+    text-align: left;
+}
+
+div.prog2assignment_spec_html table#battle_sim_alg tr td:first-child {
+    text-align: center;
+    padding-right: 1em;
+}
+
+div.prog2assignment_spec_html table#battle_sim_alg td {
+    vertical-align: baseline;
+    /*border: 1px solid black;*/
+}
+
+/* vertikalny text v bunke */
+div.prog2assignment_spec_html table#battle_sim_alg tr:nth-child(5) td:first-child div {
+    -webkit-transform: rotate(-90deg); /* Chrome, Opera 15+, Safari 3.1+ */
+    -ms-transform: rotate(-90deg); /* IE 9 */
+    transform: rotate(-90deg); /* Firefox 16+, IE 10+, Opera */
+    padding-top: 30%;
+
+}
+
+div.prog2assignment_spec_html table#battle_sim_alg tr:nth-child(5) td:first-child {
+    vertical-align: middle;
+}
+
+div.prog2assignment_spec_html table#battle_sim_alg tr:nth-child(5) td:nth-child(2),
+div.prog2assignment_spec_html table#battle_sim_alg tr:nth-child(n+6):nth-child(-n+9) td:nth-child(1) {
+    border-left-width: 3px;
+    border-left-style: solid;
+    padding-left: 1em;
+}
+
+
+div.prog2assignment_spec_html table#battle_sim_alg tr:nth-child(4) td {
+    padding-bottom: 1em;
+}
+
+div.prog2assignment_spec_html table#battle_sim_alg tr:nth-child(10) td {
+    padding-top: 1em;
+}
+
+/*  KONIEC Tabulka s algoritmom battle simulatora */
+
+
+/* Examples*/
+
+div.columns.z4_priklady div.column {
+    margin: 0 0 0 0;
+}
+
+div.columns.z4_priklady div.column pre.command-line {
+    margin: 0 0 0 0;
+}
+
+div.columns.z4_priklady div.column pre.line-numbers {
+    margin: 0 0 1em 0;
+    height: 300px;
+}
+
+div.prog2_assig_spec_section.priklady div.columns pre {
+    margin: 1em 0 1em 0;
+}
+
+div.prog2_assig_spec_section.priklady div.columns p {
+    text-align: left;
+}
+
+div.prog2_assig_spec_section.priklady div.columns div.column:not(:last-child) {
+    border-right: 1px solid #ddd;
+}
+
+div.prog2_assig_spec_section.priklady div.columns div.column {
+    padding: 0.5em;
+}
+
+
+/* Close left panel */
+
+div.prog2assignment span.toggle_left_panel {
+    color: #5755d9;
+    cursor: pointer;
+    padding: 0.5em;
+}
+
+div.prog2assignment span.toggle_left_panel:hover{
+    text-decoration: underline;
+}
+
+
+/* vseobecne pre table */
+
+div.prog2assignment_spec_html table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+
+div.prog2assignment_spec_html table td {
+    border: 0;
+    padding: 0.4em 0.5em 0.4em 0.5em;
+}
+
+div.prog2assignment_spec_html table.my_table.terms tr td:first-child {
+    text-align: left;
+}
+
+
+div.prog2assignment_spec_html table.my_table.scenare_table tr td:nth-child(2) {
+    width: 20%;
+}
+
+
+
+
+
+
+   
+

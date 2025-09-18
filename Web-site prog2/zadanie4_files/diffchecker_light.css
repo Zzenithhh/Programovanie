@@ -1,0 +1,36 @@
+/* Diff checker panel */
+
+div.diffchecker_panel table.diffchecker_table tr.diffchecker_row td.diff_left_row_number {
+    color: #cbcbcb;
+}
+
+div.diffchecker_panel table.diffchecker_table tr.diffchecker_row td.diff_right_row_number {
+    color: #cbcbcb;
+}
+
+div.diffchecker_panel table.diffchecker_table tr.diffchecker_row td.diff_left_line.changed {
+   background-color: #fff6f6;
+}
+
+div.diffchecker_panel table.diffchecker_table tr.diffchecker_row td.diff_right_line.changed {
+   background-color: #ebfff0;
+}
+
+div.diffchecker_panel table.diffchecker_table tr.diffchecker_row td.diff_left_line span.left_chunk_changed {
+    background-color: #ffe7e7;
+    color: #dc4848;
+}
+
+div.diffchecker_panel table.diffchecker_table tr.diffchecker_row td.diff_right_line span.right_chunk_changed {
+    background-color: #c8efd2;
+    color: #338534;
+}
+
+
+div.diffchecker_panel span.diffchecker_removals {
+    color: #cc3c3c;
+}
+
+div.diffchecker_panel span.diffchecker_additions {
+    color: #257d25;
+}

@@ -1,0 +1,164 @@
+/* Style for assignment specification HTML */
+
+div.prog2assignment_spec_html {
+
+}
+
+div.prog2assignment_spec_html div.divider {
+}
+
+div.prog2assignment_spec_html img {
+}
+
+div.prog2assignment_spec_html ol,
+div.prog2assignment_spec_html ul,
+div.prog2assignment_spec_html h1,
+div.prog2assignment_spec_html h2,
+div.prog2assignment_spec_html h3,
+div.prog2assignment_spec_html h4,
+div.prog2assignment_spec_html h5,
+div.prog2assignment_spec_html h6 {
+}
+
+div.prog2assignment_spec_html h4,
+div.prog2assignment_spec_html h5,
+div.prog2assignment_spec_html h6 {
+
+}
+
+div.prog2assignment_spec_html pre {
+
+}
+
+div.prog2assignment_spec_html ul,
+div.prog2assignment_spec_html ol {
+
+}
+
+div.prog2assignment_spec_html div.prog2_assig_spec_toc ol a{
+    background: #f8f8ff;
+}
+
+div.prog2assignment_spec_html div.prog2_assig_spec_toc ul {
+    border-left-color: #f1f3f5;
+}
+
+div.prog2assignment_spec_html div.columns.image {
+}
+
+div.prog2assignment_spec_html div.columns.image img {
+
+}
+
+div.prog2assignment_spec_html div.columns.image p.image_label {
+}
+
+div.prog2assignment_spec_html div.panel.scenare div.panel-header {
+    background-color: #5755d9;
+    color: white;
+}
+
+div.prog2assignment_spec_html div.panel.scenare div.panel-footer {
+    background-color: #f7f7f7;
+}
+
+div.prog2assignment_spec_html div.columns.priklady div.column {
+}
+
+div.prog2assignment_spec_html div.prog2_assig_spec_section {
+}
+
+div.prog2assignment_spec_html div.prog2_assig_spec_subsection {
+}
+
+div.prog2assignment_spec_html div.prog2_assig_spec_section.zdroje ol {
+}
+
+
+/*  Tabulka s algoritmom battle simulatora */
+
+div.prog2assignment_spec_html table#battle_sim_alg {
+
+}
+
+div.prog2assignment_spec_html table#battle_sim_alg tr td:first-child {
+
+}
+
+div.prog2assignment_spec_html table#battle_sim_alg td{
+    border: 0;
+}
+
+
+/* vertikalny text v bunke */
+div.prog2assignment_spec_html table#battle_sim_alg tr:nth-child(5) td:first-child div {
+
+}
+
+div.prog2assignment_spec_html table#battle_sim_alg tr:nth-child(5) td:first-child{
+}
+
+div.prog2assignment_spec_html table#battle_sim_alg tr:nth-child(5) td:nth-child(2),
+div.prog2assignment_spec_html table#battle_sim_alg tr:nth-child(n+6):nth-child(-n+9) td:nth-child(1) {
+    border-left-color: #dcdcff;
+}
+
+
+div.prog2assignment_spec_html table#battle_sim_alg tr:nth-child(4) td {
+}
+
+div.prog2assignment_spec_html table#battle_sim_alg tr:nth-child(10) td {
+}
+
+/*  KONIEC Tabulka s algoritmom battle simulatora */
+
+
+
+/* Tabulka s bodovanim */
+
+div.prog2assignment_spec_html div.panel table.scoring tr.row-tall td{
+    /*border-top-color: #7371d4;*/
+    border-bottom-color: #c6c5ea;
+    background-color: #f8f8ff;
+}
+
+div.prog2assignment_spec_html div.panel table.scoring tr:last-child td:last-child{
+    background-color: #5755d9;
+    color: white;
+}
+
+
+div.prog2assignment_spec_html div.panel table.scoring span.label.scenario_scoring{
+    border: 1px solid #8d8d8e;
+}
+
+div.prog2assignment_spec_html div.panel table.scoring tr td:not(div.prog2assignment_spec_html div.panel table.scoring tr:last-child td) {
+    border-bottom-color: #f2f2f2;
+}
+
+div.prog2assignment_spec_html div.panel table.scoring tr td:nth-child(1){
+    border-right-color: #f2f2f2;
+}
+
+div.prog2assignment_spec_html div.panel table.scoring tr td:nth-child(2):not(div.prog2assignment_spec_html div.panel table.scoring tr:last-child td){
+    background-color: #fafaff;
+}
+
+/* SPECIALITA PRE Z3/2025 */
+div.prog2assignment_spec_html span.z3_ptr { /* array and pointer names */
+    padding: 0 0.3em;
+    background: #ffeae7;
+    color: #521d10;
+}
+
+div.prog2assignment_spec_html span.z3_lit { /* literals, error messages */
+    padding: 0 0.3em;
+    background: #eaeaea;
+    color: #272727;
+}
+
+div.prog2assignment_spec_html span.z3_cmd { /* command names */
+    padding: 0 0.3em;
+    background: #ebe8ff;
+    color: #492f8f;
+}

@@ -1,0 +1,262 @@
+div#prog2_header_container {
+    background: #222251;
+}
+
+div.prog2menu a {
+    color: #ddf !important;
+}
+
+div.prog2menu form span.badge {
+    color: #9e9ed2;
+}
+
+div.prog2menu div.divider-vert::before {
+    border-left: .05rem solid #7f7fbb !important;
+}
+
+div.prog2menu i.prog2_dark_switch {
+    background: #2d2d5b !important;
+    border: .05rem solid #5d5daa !important;
+}
+
+div.prog2menu i.prog2_dark_switch::before {
+    background: #9a9ad5 !important;
+}
+
+
+div.prog2menu form.prog2_header_search_form input[type="text"] {
+    background: #3d3d76;
+    border: 1px solid #6d6dc4;
+    color: #ccf;
+}
+
+div.prog2menu form.prog2_header_search_form input[type="text"]::placeholder {
+    color: #ccf !important;
+}
+
+div.prog2menu form.prog2_header_search_form button {
+    background: #3d3d8e !important;
+    border: 1px solid #6262b0 !important;
+}
+
+div.prog2menu a.header_uim_link {
+    color: #9e9ed2 !important;
+}
+
+div.prog2menu a.header_assignments_link {
+    color: #c5c5f4 !important;
+}
+
+
+div.sub_notification.sub_notification_active {
+    /*box-shadow: 1px 8px 25px 0 rgba(0, 0, 0, 0.40);*/
+    /*-webkit-box-shadow: 1px 8px 25px 0 rgba(0, 0, 0, 0.40);*/
+    /*-moz-box-shadow: 1px 8px 25px 0 rgba(0, 0, 0, 0.40);*/
+}
+
+div.sub_notification div.toast {
+
+}
+
+a.prog2_download_link {
+    background: #f4f4ff;
+}
+
+p.my_heading {
+    border-left-color: #5755d9;
+    background: #fbfbfb;
+}
+
+
+div.prog2user_progress_bar div.progress_bar {
+    background-color: white;
+}
+
+
+div.prog2user_progress_bar .bar div.bar-item {
+    color: transparent;
+    background: none;
+}
+
+
+div.prog2user_progress_bar div.progress_points_outside {
+    color: #963800;
+}
+
+div.prog2user_progress_bar span.progress_points_inside {
+    color: white;
+}
+
+div.panel.prog2assig_form {
+    border: none !important
+}
+
+div.prog2assig_form .panel-body{
+    border: 1px solid #5755d9 !important;
+}
+
+div.prog2assig_blind_review .panel-body{
+    border: 1px solid #5755d9 !important;
+}
+
+div.prog2assig_blind_review_result .panel-body{
+    border: 1px solid #5755d9 !important;
+}
+
+div.prog2assig_info {
+    border: none !important;
+    background: #f7f6ff;
+}
+
+div.prog2assig_info div.assignment_divider{
+    border-top-color: #e2e1e9 !important;
+}
+
+
+
+div.sub_view_build_flags span.badge.red::after {
+    background-color: #e85600;
+}
+
+
+tr.prog2sub_detail_points_table_summary_line {
+    border-top-color: #ddd;
+}
+
+td.prog2sub_detail_points_table_title {
+    border-right-color: #ddd;
+}
+
+
+/* Copy button Prism.js */
+div.code-toolbar > .toolbar a,
+div.code-toolbar > .toolbar button,
+div.code-toolbar > .toolbar span {
+    background: none !important;
+    -moz-box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    box-shadow: none !important;
+    background: #5755d9 !important;
+    color: white !important;
+}
+
+.badge:not([data-badge])::after,
+.badge[data-badge]::after {
+    background: none !important;
+    box-shadow: none !important;
+    color: #6d6db0 !important;
+}
+
+div.prog2assig_list .tile.tile-centered.prog2assig_tile:not(:last-of-type) {
+    /* background: #101010; */
+    border-bottom: 1px dotted #f1f1f1 !important;
+}
+
+
+/* Testovacie priklady v zadani */
+
+
+/* Scenar */
+
+div.prog2_assig_spec_section.test_scenarios div.scenario_title div.scenario_number {
+    background: #5755d9;
+    color: white;
+}
+
+div.prog2_assig_spec_section.test_scenarios div.scenario_title div.scenario_text {
+    background: #7674f2;
+    color: #fff;
+}
+
+
+/* Priklad */
+
+div.prog2_assig_spec_section.test_scenarios div.example_container {
+    border: 1px solid #dfdfdf;
+}
+
+div.prog2_assig_spec_section.test_scenarios div.example_title div.example_text {
+    background: #eaeaea;
+    border: 1px solid #ccc;
+}
+
+
+/* Submission history new 1. 3. 2025 */
+/* Thanks to: https://codepen.io/j471n/pen/vYJaLvm */
+
+/* Submission history timeline*/
+:root {
+    --timeline-line-color: #d4d1f1;
+    --timeline-dot-color: #5755d9;
+    --timeline-card-bgcolor: #f9f8ff;
+    --timeline-card-text-color: #3b4351;
+    --timeline-card-title-color: #3b4351;
+    --timeline-card-title-bgcolor: #eeedff;
+}
+
+
+/*   Login   */
+
+div.prog2login {
+    color: #c5c5f4;
+    background: #222251;
+}
+
+div.prog2login a {
+    color: #c5c5f4 !important;
+}
+
+div.prog2login div.prog2login_username {
+    background: #34346b;
+    border: 1px solid #4c4c98;
+    border-right: none;
+}
+
+div.prog2login div.prog2login_button {
+    background: #3d3d76;
+    border: 1px solid #4c4c98;
+    border-left: none;
+}
+
+div.prog2login div.username_and_button {
+    background: #34346b;
+}
+
+
+/* Admin panel */
+
+div.prog2admin_nav {
+    background: #eef;
+}
+
+div.prog2admin_header {
+    background: #fff;
+    color: #5858c4;
+    border: 1px solid #8c8ce1;
+}
+
+
+/* Close left panel button */
+
+div.btn_left_panel_close_container {
+    border: 1px solid #ddd;
+}
+
+
+/* Progress bar */
+
+.progress-bar-points {
+    background-color: #eee;
+}
+
+.progress-bar-points-fill-smooth {
+    color: #818181;
+}
+
+
+/*  Assignment left info */
+
+div.prog2assig_info div.panel-body {
+    border: 1px solid #5755d9;
+}
+

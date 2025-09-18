@@ -1,0 +1,48 @@
+form.prog2_admin_points_export_form {
+    padding: 0.5em 0;
+}
+
+form.prog2_admin_search_form {
+    padding: 0.5em 0;
+}
+
+div.prog2_admin_form_message {
+    margin: 2em 0 0 0;
+}
+
+div.prog2_admin_search_results {
+    margin: 2em 0 0 0;
+
+}
+
+div.prog2_admin_search_one_student {
+    margin: 0 0 1em 0;
+}
+
+div.prog2_admin_search_one_student .panel-header {
+
+}
+
+
+div.prog2_admin_search_one_student_assignment {
+    margin: 1.5em 0 0 0;
+}
+
+div.prog2_admin_search_one_student_submission {
+    padding: 0 0 1.5em 0;
+
+}
+
+div.prog2_admin_search_one_student .panel-footer {
+}
+
+
+div.prog2_admin_submission_view {
+
+}
+
+div#prog2_assignments_editor form{
+    border-radius: 10px;
+    margin-bottom: 1em;
+    padding: 1em;
+}
